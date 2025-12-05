@@ -22,6 +22,8 @@ The YaarZoo iOS app is a social networking application that allows users to conn
 - **UI/UX:**
   - The app's design is consistent with the YaarZoo web panel.
   - Includes static UI designs for the registration, profile, and create post pages.
+- **Debugging:**
+  - Enerything is logged and print in the logs to check the response and api integrations.
 
 ## Known Issues
 
